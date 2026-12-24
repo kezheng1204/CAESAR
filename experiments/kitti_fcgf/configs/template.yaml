@@ -1,0 +1,61 @@
+seed: 34071204
+
+data:
+  voxel_size: 0.3
+  workers: 8
+  max_frame_gap: 30
+  min_scale: 0.8
+  max_scale: 1.2
+
+train:
+  epochs: 210
+  batch_size: 8
+  ema_decay: 0.3
+
+optimizer:
+  lr: 5.0e-4
+  betas: [0.9, 0.999]
+  weight_decay: 0.01
+  eps: 1.e-8
+  warmup_steps: 200
+  warmup_start_factor: 0.1
+  min_lr: 10.e-5
+
+dcrm:
+  candidates: 5
+  geometry_neighbors: 48
+  range_similarity_threshold: 0.3
+  proposals_per_direction: 5000
+
+satr:
+  iterations: 5
+  rank_tolerance: 0.005
+  lr: 0.1
+  temperature: 0.7
+  volume_weight: 0.001
+  volume_epsilon: 0.1
+
+rls:
+  hypotheses: 4
+  consensus_threshold: 0.6
+  rediscovery_radius: 2.0
+  max_labels: 13000
+
+hardest_contrastive:
+  positives: 1280
+  negatives: 512
+  positive_margin: 0.1
+  negative_margin: 1.4
+  trim_fraction: 0.01
+
+spd:
+  targets_per_pair: 128
+  mask_ratio: 0.1
+  noise_std: 0.01
+  beta: 0.003
+  weight: 0.001
+
+test:
+  sample_points: 8000
+  ransac_distance: 0.6
+  ransac_iterations: 500000

@@ -1,0 +1,36 @@
+# Python bytecode, compiled extensions, and build artifacts
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+/build/
+/dist/
+
+# Local environments, test caches, and coverage
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Editor and macOS artifacts
+.idea/
+.vscode/
+.DS_Store
+._*
+
+# Local datasets, checkpoints, and experiment outputs
+/data/
+/checkpoints/
+/pretrained/
+/weights/
+/output/
+/outputs/
+/logs/
+/wandb/
+*.pth
+*.ckpt
+*.log
